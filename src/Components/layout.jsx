@@ -1,0 +1,12 @@
+import Header from "./Header/Header.jsx"
+import Footer from "./Footer/Footer.jsx"
+
+export default function Layout({ children }) {
+  return (
+    <div className="min-h-screen bg-white">
+      <Header />
+      <main>{children}</main>
+      <Footer />
+    </div>
+  )
+}
